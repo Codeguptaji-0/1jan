@@ -1,0 +1,6 @@
+# Keep raw personal media & backup copy out of GitHub
+PHOTO AND VIDOES/
+media/
+media_web/
+index copy.html
+*.zip
